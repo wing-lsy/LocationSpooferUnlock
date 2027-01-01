@@ -7,7 +7,6 @@ LSPosed module for LocationSpoofer 3.3.0 (`com.vincenthzr.locationspoofer`).
 - Local membership override until 2099
 - Call quota display and local limit override
 - Disables the in-app update coordinator
-- Shows `Unlock by Wing` on launch
 
 ## Module package
 
